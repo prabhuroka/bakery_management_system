@@ -3,7 +3,7 @@ DROP DATABASE IF EXISTS bakery_database;
 -- Create database
 CREATE DATABASE IF NOT EXISTS bakery_database;
 USE bakery_database;
--- USE bakery_database;
+
 -- Roles table
 CREATE TABLE Role (
   Role_ID INT AUTO_INCREMENT PRIMARY KEY,
