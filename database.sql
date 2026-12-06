@@ -1,5 +1,4 @@
-DROP DATABASE IF EXISTS bakery_database;\
--- DROP DATABASE IF EXISTS bakery_database;
+DROP DATABASE IF EXISTS bakery_database;
 
 -- Create database
 CREATE DATABASE IF NOT EXISTS bakery_database;
